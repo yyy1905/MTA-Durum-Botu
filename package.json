@@ -1,0 +1,16 @@
+{
+  "name": "mta-discord-status-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MTA sunucu durumunu Discord'da İzliyor etkinliğiyle gösteren bot.",
+  "scripts": {
+    "start": "node src/index.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
+}
